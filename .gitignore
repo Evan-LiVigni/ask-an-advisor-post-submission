@@ -1,0 +1,31 @@
+# Packages (each teammate runs npm install to get these)
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local settings and secrets. API keys go in .env.local, which is never committed.
+.env
+.env*.local
+
+# Logs and system files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Website scraper output (each teammate rebuilds it by running the notebook)
+# Scraped pages and their list are shared in the repo; the search index is rebuilt by each person
+pipeline/website-search/outputs/*
+!pipeline/website-search/outputs/scraped_sources.csv
+.ipynb_checkpoints/
+
+# Local databases (sign-in and saved chats, item 1)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+# Saved chats and audits (src/features/auth/db.ts)
+.data/
